@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Document Type="AppWorkspace" version="1.0">
+  <Workspace
+    location = "container:"
+    name = "Runner">
+    <FileRef
+      location = "group:Runner.xcodeproj">
+    </FileRef>
+  </Workspace>
+</Document>
