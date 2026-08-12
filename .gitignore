@@ -1,64 +1,32 @@
 ```
-# Dependencies
-.dart_tool/
-.packages
-.pub/
-pubspec.lock
-
-# Build
+# Gradle
+.gradle/
 build/
-**/ios/Flutter/.last_build_id
-**/android/key.properties
+!gradle/wrapper/gradle-wrapper.jar
 
 # Android
-**/android/**/gradle-wrapper.jar
-**/android/captures/
-**/android/gradlew
-**/android/gradlew.bat
-**/android/local.properties
-**/android/**/GeneratedPluginRegistrant.java
+*.apk
+*.aar
+*.dex
 
-# iOS
-**/ios/**/flutter_export_environment.sh
-**/ios/Flutter/flutter_assets/
-**/ios/Flutter/Flutter.framework/
-**/ios/Flutter/Debug.xcconfig
-**/ios/Flutter/Release.xcconfig
-**/ios/Flutter/App.framework/
-**/ios/Pods/
-**/ios/build/
-**/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
-**/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
-
-# Web
-**/web/.build/
-**/web/build/
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
 
 # Logs
 *.log
-**/logs/
 
-# Coverage
-coverage/
-
-# Temporary files
+# Temp files
 *.tmp
-*.temp
-*.bak
+*~
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
-.env.*
-!.env.example
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+*.env.*
 ```

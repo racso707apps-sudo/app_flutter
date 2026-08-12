@@ -13,7 +13,6 @@ class MyApp extends StatelessWidget {
       title: 'Hello World App',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterialDesign: true,
       ),
       home: const MyHomePage(),
     );
